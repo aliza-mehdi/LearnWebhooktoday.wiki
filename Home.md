@@ -1,1 +1,1 @@
-Welcome to the LearnWebhooktoday wiki!
+Welcome to the LearnWebhooktoday wiki page!
